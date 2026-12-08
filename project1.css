@@ -51,6 +51,7 @@ body{
     display:flex;
     justify-content: space-between;
     flex:1;
+    margin-left: 20px;
 }
 .about-details{
     margin-top: 60px;
